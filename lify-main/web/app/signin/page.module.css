@@ -1,0 +1,17 @@
+.githubIcon {
+  background: center/contain url('./assets/github.svg');
+}
+
+.googleIcon {
+  background: center/contain url('./assets/google.svg');
+}
+
+.background {
+  /* background-image: url('./assets/background.png'); */
+  background-size: cover;
+  background: linear-gradient(-120deg, 
+        #F0F8FF 0%, 
+        #E0F7FF 30%, 
+        #B3E5FC 60%, 
+        #81D4FA 90%);
+}
